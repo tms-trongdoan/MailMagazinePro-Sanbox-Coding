@@ -6,7 +6,7 @@ gem "devise"
 gem "enumerize", "2.8.1"
 gem "kamal", require: false
 gem "pg", "1.6.3"
-gem "puma", "6.4.2"
+gem "puma", "8.0.1"
 gem "rack-cors"
 gem "rails", "8.0.2"
 gem "rbs", "3.4.4"
